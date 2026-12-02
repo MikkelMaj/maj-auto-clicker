@@ -1,0 +1,10 @@
+MAJ branding
+
+Maj retains rights to the MAJ name and woodpecker artwork,
+including the SVG, ICO, and the icon embedded in the official executable.
+The MIT license covers the software and documentation. Official downloads
+include the artwork for use as part of the app.
+
+Separate permission is required to redistribute the artwork or use it
+to brand a modified build. For an independently distributed build,
+replace MAJ Auto Clicker.ico with your own icon before building.

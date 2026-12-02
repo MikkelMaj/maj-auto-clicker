@@ -1,0 +1,10 @@
+*.exe
+*.zip
+*.clicks.json
+SHA256SUMS.txt
+bin/
+obj/
+.vs/
+*.user
+Thumbs.db
+.DS_Store

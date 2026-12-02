@@ -1,0 +1,29 @@
+MAJ Auto Clicker
+
+Extract the ZIP to any folder and double-click MAJ Auto Clicker.exe.
+The portable app uses the .NET Framework included with Windows 11
+and Windows 10 22H2. It runs with ordinary user permissions.
+
+1. Open Menu > Test window and focus the test window.
+2. Press F8, perform your clicks or drags, and press F8 again.
+   Clicks appear in the sequence as you record. Use +, - and the
+   arrows next to the click count to edit or rearrange rows.
+3. Keep the target window in place and press F9 with it focused.
+   Play in 3 s gives you time to switch to the target window.
+4. Press F10 to stop. If F10 is busy, use the shortcut shown
+   on the Stop button. Playback also stops if the target loses focus.
+
+In Mouse replay below the click list, enable Replay drags to glide
+between clicks and replay recorded drags.
+It enables Smooth motion to ease into and out of moves and Vary path
+to add small deviations while keeping the endpoints exact.
+Type a Speed multiplier from 0.01 to 2.00. New sequences start at 0.50.
+
+Always on top starts enabled. Toggle it at the bottom left.
+Place the app beside your target so it does not cover the click points.
+
+Use Menu > Open or Save to reuse a sequence. Use Playback settings
+at the bottom right for repeat and pause options.
+
+Menu > About shows the version and lets you copy it for an issue report.
+Menu > Donate a coffee opens the Buy Me a Coffee page in your browser.
