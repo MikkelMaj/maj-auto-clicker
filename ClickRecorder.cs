@@ -14,9 +14,9 @@ using System.Windows.Forms;
 [assembly: AssemblyTitle("MAJ Auto Clicker")]
 [assembly: AssemblyProduct("MAJ Auto Clicker")]
 [assembly: AssemblyDescription("Record, edit, and replay timed mouse clicks.")]
-[assembly: AssemblyVersion("1.7.4.0")]
-[assembly: AssemblyFileVersion("1.7.4.0")]
-[assembly: AssemblyInformationalVersion("1.7.4")]
+[assembly: AssemblyVersion("1.7.5.0")]
+[assembly: AssemblyFileVersion("1.7.5.0")]
+[assembly: AssemblyInformationalVersion("1.7.5")]
 
 namespace ClickRecorder
 {
